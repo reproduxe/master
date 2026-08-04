@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f6f5f2;
+  font-family: "Pretendard", "Noto Sans KR", "Hiragino Sans", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+}
